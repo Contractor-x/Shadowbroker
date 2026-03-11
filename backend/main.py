@@ -247,6 +247,8 @@ async def api_update_key(body: ApiKeyUpdate):
 # ---------------------------------------------------------------------------
 from services.news_feed_config import get_feeds, save_feeds, reset_feeds
 
+import utils.transport
+import utils.session
 @app.get("/api/settings/news-feeds")
 async def api_get_news_feeds():
     return get_feeds()
